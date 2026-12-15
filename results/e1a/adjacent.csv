@@ -1,0 +1,5 @@
+frame_a,frame_b,detector,ratio,matches,ransac_inliers,inlier_ratio,iterations,threshold_px,seed
+frame_000,frame_001,Harris,0.75,126,69,0.5476190476190477,500,3.0,42
+frame_000,frame_001,SIFT,0.75,261,117,0.4482758620689655,500,3.0,42
+frame_001,frame_002,Harris,0.75,107,32,0.29906542056074764,500,3.0,42
+frame_001,frame_002,SIFT,0.75,276,53,0.19202898550724637,500,3.0,42

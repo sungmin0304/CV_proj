@@ -1,0 +1,3 @@
+detector,frame_a,frame_b,matches,inliers,inlier_ratio,mean_inlier_px,mean_checkpoint_px,worst_point,overlap_in_frame_b_px,ratio,iterations,threshold_px,seed,model_status,panorama_status,width,height
+Harris,frame_000,frame_001,71,9,0.1267605633802817,0.6080429992965045,214.77130260476127,1,913072,0.75,500,3.0,42,ok,rendered,3663,1688
+SIFT,frame_000,frame_001,103,10,0.0970873786407767,1.1188689692666802,55.23548829044587,4,768427,0.75,500,3.0,42,ok,rendered,1615,881

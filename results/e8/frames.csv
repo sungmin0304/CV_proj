@@ -1,0 +1,13 @@
+detector,reference,ref_frame,frame,area_ratio,layout_status
+Harris,first,frame_000,frame_000,1.0,ok
+Harris,first,frame_000,frame_001,1.7679119141245871,ok
+Harris,first,frame_000,frame_002,437.3985483335897,ok
+Harris,middle,frame_001,frame_000,1.8365516477948995,ok
+Harris,middle,frame_001,frame_001,1.0,ok
+Harris,middle,frame_001,frame_002,1.7056948888629504,ok
+SIFT,first,frame_000,frame_000,1.0,ok
+SIFT,first,frame_000,frame_001,1.7082283169748758,ok
+SIFT,first,frame_000,frame_002,25.648245933952634,ok
+SIFT,middle,frame_001,frame_000,1.702593740227875,ok
+SIFT,middle,frame_001,frame_001,1.0,ok
+SIFT,middle,frame_001,frame_002,1.4708710582113684,ok
