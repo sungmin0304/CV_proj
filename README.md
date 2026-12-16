@@ -100,7 +100,7 @@ py -3.11 extract_frames.py set1.mp4 --every 60 -o set1_every60
 
 ## 구현과 참고 자료
 
-기본 알고리즘은 NumPy와 `numpy.linalg`로 구현했다. 기본 처리 코드에서 OpenCV는 파일 입출력, 색 변환, 결과 표시용 도형과 문자 그리기에 사용한다. `extract_frames.py`와 `test_pairs.py`는 수업 제공 파일이다. E1a와 E1b의 변환 쌍 생성 및 정답 판정에는 `test_pairs.py`를 사용한다.
+기본 알고리즘은 NumPy와 `numpy.linalg`로 구현했다. 기본 처리 코드에서 OpenCV는 파일 입출력, 색 변환, 결과 표시용 도형과 문자 그리기에 사용한다. E1a와 E1b의 변환 쌍 생성 및 정답 판정에는 `test_pairs.py`를 사용한다.
 
 - Computer Vision 강의 5~7. Harris, SIFT, 특징점 매칭과 파노라마.
 - D. G. Lowe (2004), [Distinctive Image Features from Scale-Invariant Keypoints](https://www.cs.ubc.ca/~lowe/papers/ijcv04.pdf), §6.1. E1b의 성분 제한과 재정규화.
